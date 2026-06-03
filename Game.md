@@ -1,4 +1,4 @@
-# A summary of Spock Lizard Auto Battler!
+# Short Summary
 
 ## Synopsis
 In the comfy cartoonish world of a kid's backyard, he plays imaginary battles with lizards! Transforming the lizards from ordinary to extraordinary anthropomorphic personalities with the power of imagination, the child will strategize, plan, and, with some clues from his lizard-cosplaying dad, triumph over other teams of lizards with his own!
