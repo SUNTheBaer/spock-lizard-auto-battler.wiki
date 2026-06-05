@@ -12,7 +12,22 @@ The title screen is an interactive scene. From launch, the player is placed in a
 
 After the battle is over, the two boxes return to cover up the lizards, and we return to the title screen, where the player can play another game by clicking on the boxes. The cycle repeats!
 
-### References
+## Relationships 
+There are five kinds of lizards, each representing either rock, paper, scissors, spock, or lizard. 
+* Rock Lizard: A punk who's ready to rock your game!
+* Paper Lizard: Dad couldn't find a fifth lizard, so he made one himself!
+* Scissor Lizard: An emo whose personality is just as sharp(and dangerous) as the scissor that he's holding. **Known as Emo Lizard**
+* Lizard Lizard: A normal lizard.
+* Spock Lizard: Live long and lizard!
+
+Their relationships with each other are as follows:
+* Rock Lizard: Knocks out Lizard Lizard and ragebaits Emo Lizard
+* Paper Lizard: Covers Rock Lizard and copyright strikes Spock Lizard
+* Emo Lizard: Bullies Lizard Lizard and cuts Paper Lizard
+* Lizard Lizard: Eats Paper Lizard and poisons Spock Lizard
+* Spock Lizard: Vaporizes Rock Lizard and melts Emo Lizard
+
+## References
 Rock, Paper, Scissors, Lizard, Spock; Super Auto Pets; Wordle
 
 
